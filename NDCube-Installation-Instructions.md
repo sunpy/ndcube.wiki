@@ -31,5 +31,5 @@ assuming that origin is the remote pointing to the main ndcube repo, i.e. <https
 ```$ cd ~/github_repos/ndcube_dev```  
 ```$ pip install -e .```  
 
-You should now be ready to use NDCube.  To check it's installed, open an Python/IPython/Jupyter Notebook session from any directory and try  
+You should now be ready to use NDCube.  To check it's installed, open an Python, IPython, or Jupyter Notebook session from any directory and try  
 ```>>> import ndcube```
