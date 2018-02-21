@@ -1,7 +1,7 @@
 # Development Version
 This page outlines how to install the development version of NDCube.  To install NDCube we will use a combination of conda, conda environments, pip and git.  We will assume these are all installed on your current system.  NDCube also requires Python 3.  Python 2 is not supported.
 
-## 1. Create Conda Environment: irispy-dev
+## 1. Create Conda Environment: ndcube-dev
 From command line in any directory, do:
 
 ```$ conda config --append channels conda-forge```  
