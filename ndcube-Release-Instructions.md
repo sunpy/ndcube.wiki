@@ -10,7 +10,7 @@ Pre-release:
 ```
 python setup.py sdist
 ```
-- [ ] Test that the sdist installs (in an (new) environment of your choice).  To do this unzip the tar file int dist/ directory.  Change into the unzipped directory and do ```pip install .```.
+- [ ] Test that the sdist installs (in an (new) environment of your choice).  To do this unzip the tar file in the dist/ directory.  Change into the unzipped directory and do ```pip install .```.
 - [ ] Check that the `ndcube.__version__` number is correct.
 - [ ] Run `ndcube.test()` to check that installed tests work
 - [ ] Commit the changes: 
