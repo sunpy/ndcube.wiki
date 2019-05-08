@@ -49,7 +49,7 @@ python setup.py sdist
 # Upload Release
 twine upload dist/ndcube-X.Y.Z.tar.gz
 ```
-- [ ] Make a PR to the ndcube-feedstock repo with the updated recipe, i.e. updated version number and mda5sum.  See https://github.com/conda-forge/sunpy-feedstock/pull/42/files as an example.  Merge once CI is passed.
+- [ ] Make a PR to the ndcube-feedstock repo with the updated recipe, i.e. updated version number and mda5sum.  See https://github.com/conda-forge/sunpy-feedstock/pull/42/files as an example.  Merge once CI is passed.  To get the mda5sum, go to the ndcube page of the pypi website, click "download files".  A table should appear with the package name/version, the file size, and the hash.  The mda5sum is the hash.
 
 On Release:
 - [ ] Make sure all builds are complete (conda-forge, etc)
