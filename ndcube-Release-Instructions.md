@@ -1,7 +1,9 @@
+For Major releases only (releasing full master branch):
 - [ ] Create and change onto a new release branch from master named with the release number ```X.Y```.
-
-For Major releases only:
 - [ ] Update RELEASE.md
+
+For Minor/bugfix releases only:
+- [ ] Move desired changes from master to existing ```X.Y``` branch.  Do this by...
 
 Pre-release:
 - [ ] Update version number in `setup.cfg` (the version number branch and don't commit yet)
