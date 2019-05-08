@@ -12,7 +12,10 @@ where ```-m 1``` selects parent 1 of the merge commit.  (If a non-merge commit i
 
 Pre-release:
 - [ ] Update version number in `setup.cfg` (the version number branch and don't commit yet)
-- [ ] run `towncrier` in the root of the repo to update the changelog.
+- [ ] run `towncrier` in the root of the repo to update the changelog.  Simply type
+```
+towncrier
+```
 - [ ] Build the source distribution:
 ```
 python setup.py sdist
