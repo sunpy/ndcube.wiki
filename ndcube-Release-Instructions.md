@@ -3,11 +3,11 @@ For Major releases only (releasing full master branch):
 - [ ] Update RELEASE.md
 
 For Minor/bugfix releases only:
-- [ ] Move desired changes from master to existing ```X.Y``` branch.  Do this by...
+- [ ] Move desired changes from master to existing ```X.Y``` branch.  Do this by cherry-picking merge commits onto the release branch.
 
 Pre-release:
 - [ ] Update version number in `setup.cfg` (the version number branch and don't commit yet)
-- [ ] Modify the changelog title (remove `(unreleased)`)
+- [ ] run `towncrier` in the root of the repo to update the changelog.
 - [ ] Build the source distribution:
 ```
 python setup.py sdist
