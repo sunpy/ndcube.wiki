@@ -3,7 +3,11 @@ For Major releases only (releasing full master branch):
 - [ ] Update RELEASE.md
 
 For Minor/bugfix releases only:
-- [ ] Move desired changes from master to release branch (```X.Y```) by cherry-picking the merge commits of the PRs to be included in the new release.  (If not all commits from a PR should be included, individual commits can be cherry-picked.)  To do this, change onto the release branch, identify the merge commits to include, and run ```git cherry-pick <merge commit> -m 1``` where ```-m 1``` selects parent 1 of the merge commit.  (If a non-merge commit is being cherry-picked, the ```-m 1``` is not necessary.)
+- [ ] Move desired changes from master to release branch (```X.Y```) by cherry-picking the merge commits of the PRs to be included in the new release.  (If not all commits from a PR should be included, individual commits can be cherry-picked.)  To do this, change onto the release branch, identify the merge commits to include, and run
+```
+git cherry-pick <merge commit> -m 1
+```
+where ```-m 1``` selects parent 1 of the merge commit.  (If a non-merge commit is being cherry-picked, the ```-m 1``` is not necessary.)
 
 
 Pre-release:
