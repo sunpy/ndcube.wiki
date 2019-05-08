@@ -22,7 +22,7 @@ python setup.py sdist
 ```
 - [ ] Test that the sdist installs (in an (new) environment of your choice).  To do this unzip the tar file in the dist/ directory.  Change into the unzipped directory and do ```pip install .```.
 - [ ] Check that the `ndcube.__version__` number is correct.
-- [ ] Run `ndcube.test()` to check that installed tests work
+- [ ] Run `ndcube.test()` to check that installed tests work.  If performing this on a Mac, be aware that there are known matplotlib Mac backend issues which may cause the tests to abort with an "Abort trap: 6" error.  This doesn't appear to be a problem with ndcube or the ability to release a new version.
 - [ ] Commit the changes: 
 ```
 git add .
