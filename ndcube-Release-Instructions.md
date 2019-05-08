@@ -85,5 +85,3 @@ git pull <local upstream name> <version>
 Please enjoy,
 The ndcube Developers
 ```
-Post Release:
-- [ ] Update CHANGELOG.rst (Add a new heading for the next release)
