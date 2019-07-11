@@ -34,13 +34,13 @@ git push upstream X.Y
 ```
 - [ ] Check that Travis passes on release commit
 - [ ] Check that AppVeyor passes on release commit
-- [ ] Check that RTD is building the documentation correctly and the version is correct.  Checking the build of the master branch (labeled "latest" on RTD site).
 - [ ] Release on GitHub (tag should be full version number preceded by a `v`)
 ```
 git checkout X.Y
 git tag vX.Y.Z
 git push --follow-tags upstream vX.Y.Z
 ```
+- [ ] Check that RTD is building the documentation correctly and the version is correct.  The version should appear automatically but may be have to set to "Active" manually.
 - [ ] Release on PyPI:
 ```
 # Make sdist
