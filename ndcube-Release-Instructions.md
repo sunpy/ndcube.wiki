@@ -1,6 +1,6 @@
 For Major releases only (releasing full master branch):
 - [ ] Create and change onto a new release branch from master named with the release number ```X.Y```.
-- [ ] Update RELEASE.md
+- [ ] Make sure ```xonsh``` is installed and then change into the root directory of the ```ndcube``` packages.  Also ensure sunpy repo is cloned.  Then from the command prompt, run ```path_to_root_dir_of_sunpy_repo/tools/generate_releaserst.xsh 1.2.0 --project-name=ndcube --repo=sunpy/ndcube --pretty-project-name=ndcube```
 
 For Minor/bugfix releases only:
 - [ ] Move desired changes from master to release branch (```X.Y```) by cherry-picking the merge commits of the PRs to be included in the new release.  (If not all commits from a PR should be included, individual commits can be cherry-picked.)  To do this, change onto the release branch, identify the merge commits to include, and run
