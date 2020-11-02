@@ -36,7 +36,7 @@ git add .
 git commit -m "Release vX.Y.Z"
 ```
 
-- [ ] Push directly to the release branch on SunPy
+- [ ] Push directly to the release branch on sunpy ndcube repo
 ```
 git push upstream X.Y
 ```
