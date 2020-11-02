@@ -58,7 +58,7 @@ If there is an issue at this step, the fix will be to update the config in the [
 Since we use tags, you will to update the tag and force push it.
 Then (re)start the tag job on [azure pipelines](https://dev.azure.com/sunpy/sunpy/_build?definitionId=4).
 
-- [ ] Update the conda forge [sunpy-feedstock repo](https://github.com/conda-forge/sunpy-feedstock), ideally a bot should do it for you
+- [ ] Update the conda forge [ndcube-feedstock repo](https://github.com/conda-forge/ndcube-feedstock), ideally a bot should do it for you
 
 **Post Release:**
 - [ ] Make sure all builds of sunpy are complete and uploaded (conda-forge and wheels)
