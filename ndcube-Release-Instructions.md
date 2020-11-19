@@ -36,7 +36,7 @@ git add .
 git commit -m "Release vX.Y.Z"
 ```
 
-- [ ] Push directly to the release branch on sunpy ndcube repo
+- [ ] Push directly to the release branch on sunpy/ndcube repo
 ```
 git push upstream X.Y
 ```
@@ -61,7 +61,7 @@ Then (re)start the tag job on [azure pipelines](https://dev.azure.com/sunpy/sunp
 - [ ] Update the conda forge [ndcube-feedstock repo](https://github.com/conda-forge/ndcube-feedstock), ideally a bot should do it for you.  If not, the PR should reset the build number and update the version number and mda5sum.  See https://github.com/conda-forge/sunpy-feedstock/pull/42/files as an example.  Merge once CI is passed.  To get the mda5sum, go to the ndcube page of the pypi website, click "download files".  A table should appear with the package name/version, the file size, and the hash.  The mda5sum is the hash.
 
 **Post Release:**
-- [ ] Make sure all builds of sunpy are complete and uploaded (conda-forge and wheels)
+- [ ] Make sure all builds of ndcube are complete and uploaded (conda-forge and wheels)
 - [ ] Create the release on GitHub releases, copy the changelog into the description. The following pandoc command will convert it to markdown: `pandoc -t markdown_strict CHANGELOG.rst`.
 - [ ] Enable the tag on Read the Docs.
 - [ ] For a final major release, make a commit to master which renders the changelog and removes the files.
