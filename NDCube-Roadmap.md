@@ -28,3 +28,6 @@ For context, there is currently a discussion about whether all or part of NDCube
 # Support for Other Array Types
 e.g. dask
 ...
+
+# Support for Interoperability between Subclasses
+* **Provide decorator to call other subclasses methods:** Compliant subclasses would write a hook whose API is defined by ndcube.  Then the decorator would convert one subclass to another, call the method, then reconvert back to the original subclass.
