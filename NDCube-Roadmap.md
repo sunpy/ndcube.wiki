@@ -24,3 +24,7 @@ For context, there is currently a discussion about whether all or part of NDCube
 
 # I/O / Type Conversion
 * **Enable creation of an `NDCube` from an `xarray` instance and/or vice versa.**
+
+# Support for Other Array Types
+e.g. dask
+...
