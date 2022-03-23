@@ -1,4 +1,4 @@
-This page attempts to summarize the roadmap for the NDCube class post 2.0.  It is based on issues and PRs open at time of writing but can be developed through subsequent discussions and new issues.
+This page attempts to summarize the roadmap for the NDCube class post 2.0.  It is based on issues and PRs open at time of writing (March 2022) but can be developed through subsequent discussions and new issues.
 
 For context, there is currently a discussion about whether all or part of NDCube should be upstreamed to astropy NDData.  This document might help to clarify what desired future features could also end up in astropy NDData.
 
