@@ -15,3 +15,12 @@ For context, there is currently a discussion about whether all or part of NDCube
 * **Add Support of Functional Masks and Uncertainty**: Instead of storing all uncertainty of mask information as dense arrays, enable a function to be defined that takes data as an input and generates the mask/uncertainty on the fly.  This would save memory and may make some data manipulation methods faster as the mask and uncertainty would not have to be recalculated.
 * **MaskCollection class**: A data set may want to flag pixels based on different criteria, e.g. exposed area of detector, signal-to-noise, cosmic ray hits, feature type, e.g. active region, flare etc.  A MaskCollection class would store all these masks and all the user to mask the data with the one (or combination of masks) required at the time.
 
+# Concerning Coordinates
+* **NDCube.coords*:* Create a wrapper that defines a common API for interacting with coordinates, irrespective of whether they are stored in the `WCS`, `ExtraCoords` or `GlobalCoords`.
+* **Provide an API to get the bounding box of a cube**
+* **Add SpectralCoord** support to ExtraCoords**
+* **Identification and Extraction of sub-cubes based on physical types of axes**
+* **Provide a decorator that validates world axes of a given NDCube**
+
+# I/O / Type Conversion
+* Enable creation of an `NDCube` from an `xarray` instance and/or vice versa.
