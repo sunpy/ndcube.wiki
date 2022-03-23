@@ -9,7 +9,7 @@ For context, there is currently a discussion about whether all or part of NDCube
 * **Superpixel method:** Subtlely different to `ǸDCube.resample`.  This method would degrade resolution by creating macropixels of a certain integer number of pixels in each dimension.  The values would then be combined by sum function selected by the user, e.g. sum, mean, median, min, max, etc.  This is simpler to use and to implement than `ǸDCube.resample`, and crucially in the case of summing, flux can be conserved in very simple way.  A use of this would be to increase the signal-to-noise ratio.  In this case, the user will not want to reproject to a new pixel grid and risk not conserving flux.
 
 # Metadata
-* Sliceable Metadata: Develop a metadata class that can live at `NDCube.meta`.  This class allows metadata to be associated with data axes so long as they have the same shape as these axes.  Then when the `NDCube` is sliced, those metadata can be automatically sliced accordingly.
+* **Sliceable Metadata**: Develop a metadata class that can live at `NDCube.meta`.  This class allows metadata to be associated with data axes so long as they have the same shape as these axes.  Then when the `NDCube` is sliced, those metadata can be automatically sliced accordingly.
 
 # Masks & Uncertainty
 * **Add Support of Functional Masks and Uncertainty**: Instead of storing all uncertainty of mask information as dense arrays, enable a function to be defined that takes data as an input and generates the mask/uncertainty on the fly.  This would save memory and may make some data manipulation methods faster as the mask and uncertainty would not have to be recalculated.
