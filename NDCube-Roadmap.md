@@ -2,6 +2,9 @@ This page attempts to summarize the roadmap for the NDCube class post 2.0.  It i
 
 For context, there is currently a discussion about whether all or part of NDCube should be upstreamed to astropy NDData.  This document might help to clarify what desired future features could also end up in astropy NDData.
 
+# IO
+* `NDCube.save/write`: Add a method to write out an `NDCube` to one of a set of supported file types.
+
 # Data Manipulation
 * **Arithmetic Operations:** Enable scalars, arrays and quantities to be added/subtracted and multiplied/divided with an `NDCube`.  Also allow NDCubes to be combined via arithmetic operations if they have compatible coordinates.
 * **Unit Conversion:** Add a `NDCube.to()` method that converts the NDCube to a new unit.
