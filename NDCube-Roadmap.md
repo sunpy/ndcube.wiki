@@ -24,6 +24,7 @@ For context, there is currently a discussion about whether all or part of NDCube
 * **Add SpectralCoord support to ExtraCoords**
 * **Identification and Extraction of sub-cubes based on physical types of axes**
 * **Provide a decorator that validates world axes of a given NDCube**
+* **Upstream WCS wrappers to astropy**:
 
 # I/O / Type Conversion
 * **Enable creation of an `NDCube` from an `xarray` instance and/or vice versa.**
