@@ -26,7 +26,7 @@ Please go `here <https://docs.sunpy.org/en/latest/dev_guide/index.html>`_ for ou
 
 - [ ] Update the changelog using [towncrier](https://pypi.org/project/towncrier/):
 ```
-towncrier --version vX.Y.Z
+towncrier build --version vX.Y.Z
 ```
 if it's a rc (release candidate) release do not select the option to delete the changelog files. We release full changelogs for all rcs.
 
