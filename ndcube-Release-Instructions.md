@@ -74,7 +74,7 @@ Email Template
 
 Dear all,
 
-The SunPy developers present to you the latest release of SunPy <version>.
+The SunPy and ndcube developers present to you the latest release of ndcube <version>.
 In this update the headline fixes are <fill in>
 
 The full changelog is:
@@ -85,16 +85,16 @@ To update you can run these following commands:
 
 Pip users:
 
-pip install -U sunpy
+pip install -U ndcube
 
 Conda Users:
 
-conda update sunpy
+conda update ndcube
 
 GitHub Users:
 
 git pull <local upstream name> <version>
 
 Please enjoy,
-The SunPy Developers
+The SunPy & ndcube Developers
 ```
