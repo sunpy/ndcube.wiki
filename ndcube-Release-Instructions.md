@@ -1,5 +1,6 @@
 **For major releases only:**
-- [ ] Update RELEASE.rst
+- [ ] Update RELEASE.rst (see https://github.com/sunpy/sunpy/wiki/Core%3A-Feature-Freeze-Checklist)
+- [ ] Update .zenodo.json (see https://github.com/sunpy/sunpy/wiki/Core%3A-Feature-Freeze-Checklist)
 - [ ] Do a conda-forge build for at least one of the release candidates
 - [ ] Remove the files under the developer's guide except for `index.rst`, `stability.rst` and `sunpy_stability.yaml`. Then change the `index.rst` file to read:
 
