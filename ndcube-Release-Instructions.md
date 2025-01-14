@@ -2,21 +2,6 @@
 - [ ] Update RELEASE.rst (see https://github.com/sunpy/sunpy/wiki/Core%3A-Feature-Freeze-Checklist)
 - [ ] Update .zenodo.json (see https://github.com/sunpy/sunpy/wiki/Core%3A-Feature-Freeze-Checklist)
 - [ ] Do a conda-forge build for at least one of the release candidates
-- [ ] Remove the files under the developer's guide except for `index.rst`, `stability.rst` and `sunpy_stability.yaml`. Then change the `index.rst` file to read:
-
-```
-.. _dev_guide:
-
-Developer's Guide
-=================
-
-Please go `here <https://docs.sunpy.org/en/latest/dev_guide/index.html>`_ for our up to date developer's guide.
-
-.. toctree::
-   :maxdepth: 2
-
-   stability
-```
 
 **Branching:**
 - [ ] Create and change onto a new release branch from master labeled with the release number ```X.Y```.
